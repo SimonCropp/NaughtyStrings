@@ -17,6 +17,6 @@
     <PackageVersion Include="EmptyFiles" Version="8.20.1" />
     <PackageVersion Include="SimpleInfoName" Version="3.2.1" />
     <PackageVersion Include="Verify" Version="33.8.0" />
-    <PackageVersion Include="TUnit" Version="1.88.3" />
+    <PackageVersion Include="TUnit" Version="1.90.0" />
   </ItemGroup>
 </Project>
