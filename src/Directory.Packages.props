@@ -7,7 +7,7 @@
     <PackageVersion Include="Bogus" Version="35.6.5" />
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="30.0.1" />
     <PackageVersion Include="Polyfill" Version="12.0.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.193" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.194" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
     <PackageVersion Include="System.CodeDom" Version="11.0.0" />
     <PackageVersion Include="UnicodeInformation" Version="2.7.1" />
